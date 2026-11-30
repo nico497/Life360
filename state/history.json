@@ -287,6 +287,54 @@
      "pages": 3
     }
    }
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-11-30T19:22:33+00:00",
+   "sites": {
+    "Life360": {
+     "new": 0,
+     "updated": 1,
+     "removed": 0,
+     "pages": 3
+    },
+    "Bark": {
+     "new": 1,
+     "updated": 8,
+     "removed": 775,
+     "pages": 1395
+    },
+    "FamiSafe": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Qustodio": {
+     "new": 1,
+     "updated": 5,
+     "removed": 0,
+     "pages": 448
+    },
+    "GeoZilla": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 15
+    },
+    "Find My Kids": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 996
+    },
+    "Google Family Link": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 3
+    }
+   }
   }
  ]
 }

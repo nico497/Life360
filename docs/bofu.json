@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Family location sharing, driving safety, and family-safety mobile apps",
   "you": "Life360",
-  "generated": "2026-11-23T18:21:06+00:00",
+  "generated": "2026-11-30T19:24:39+00:00",
   "state_updated": "2026-10-20T02:19:58+00:00",
   "repo": "nico497/Life360"
  },
@@ -47,8 +47,8 @@
   },
   {
    "name": "Bark",
-   "tracked": 3386,
-   "considered": 2267,
+   "tracked": 3388,
+   "considered": 2268,
    "own_pricing": "https://www.bark.us/pricing/",
    "hubs": []
   },
@@ -61,8 +61,8 @@
   },
   {
    "name": "Qustodio",
-   "tracked": 555,
-   "considered": 447,
+   "tracked": 556,
+   "considered": 448,
    "own_pricing": null,
    "hubs": []
   },
@@ -115,7 +115,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 69,
-  "templated pages": 1387
+  "templated pages": 1388
  },
  "pages": [
   {
