@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Family location sharing, driving safety, and family-safety mobile apps",
-  "updated": "2026-11-30T19:22:33+00:00",
+  "updated": "2026-12-07T19:44:57+00:00",
   "window_days": 30,
   "repo": "nico497/Life360",
   "first_run": false,
@@ -10,11 +10,11 @@
    "classify: Anthropic API 401: invalid x-api-key",
    "analysis: Anthropic API 401: invalid x-api-key"
   ],
-  "pending": 341,
+  "pending": 346,
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-20T02:19:58+00:00",
-  "tracking_days": 41
+  "tracking_days": 48
  },
  "types": [
   [
@@ -163,7 +163,7 @@
     {
      "section": "tile-trackers",
      "pages": 102,
-     "new": 6
+     "new": 5
     }
    ],
    "ok": true,
@@ -180,35 +180,35 @@
    "name": "Bark",
    "site": "https://www.bark.us",
    "you": false,
-   "n": 91,
-   "site_pages": 2446,
-   "n_prev": 82,
-   "refreshed": 80,
+   "n": 127,
+   "site_pages": 2450,
+   "n_prev": 363,
+   "refreshed": 114,
    "mix": {
     "compare": 25,
-    "howto": 20,
-    "list": 6,
+    "howto": 24,
+    "list": 7,
     "research": 5,
     "case": 7,
     "opinion": 5,
     "news": 2,
-    "landing": 11
+    "landing": 13
    },
    "stages": {
-    "learning": 37,
+    "learning": 42,
     "comparing": 4,
-    "buying": 36,
+    "buying": 38,
     "customers": 4
    },
    "topics": [
     "kids smart watch comparison",
     "kids smart watch comparison features",
     "parenting skills digital age",
-    "learning apps for kids",
-    "emoji meanings and slang guide"
+    "hoop app safety risks for kids",
+    "family-friendly multiplayer games online"
    ],
-   "unclassified": 276,
-   "removed": 942,
+   "unclassified": 39,
+   "removed": 939,
    "removed_titles": [
     "Safer Music Devices for Kids: A Roundup of Our Top Choices",
     "Chromebook parental controls",
@@ -226,30 +226,9 @@
     "Cable dish",
     "Cable charter"
    ],
-   "new": 14,
-   "updated": 77,
-   "bulk": [
-    {
-     "type": "edit",
-     "day": "2026-11-03",
-     "pages": 188
-    },
-    {
-     "type": "edit",
-     "day": "2026-11-04",
-     "pages": 28
-    },
-    {
-     "type": "edit",
-     "day": "2026-11-05",
-     "pages": 78
-    },
-    {
-     "type": "edit",
-     "day": "2026-11-20",
-     "pages": 23
-    }
-   ],
+   "new": 16,
+   "updated": 111,
+   "bulk": [],
    "programmatic": [
     {
      "section": "app-overview",
@@ -259,7 +238,7 @@
     {
      "section": "content-review",
      "pages": 203,
-     "new": 8
+     "new": 6
     },
     {
      "section": "slang-word",
@@ -286,9 +265,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.bark.us/sitemap_index.xml",
-   "pages": 2446,
+   "pages": 2450,
    "undated": 0,
-   "new_urls": 2,
+   "new_urls": 4,
    "play": "Refreshes smartwatch and phone comparisons, publishes research, case studies and parent guides, and removes 164 old pages.",
    "aimed": "Parents ready to buy devices"
   },
@@ -335,10 +314,10 @@
    "name": "Qustodio",
    "site": "https://www.qustodio.com",
    "you": false,
-   "n": 8,
-   "site_pages": 556,
-   "n_prev": 9,
-   "refreshed": 8,
+   "n": 12,
+   "site_pages": 559,
+   "n_prev": 6,
+   "refreshed": 10,
    "mix": {
     "compare": 0,
     "howto": 2,
@@ -361,26 +340,26 @@
     "parental control and digital wellbeing features",
     "vrchat safety for teens"
    ],
-   "unclassified": 4,
+   "unclassified": 8,
    "removed": 0,
    "removed_titles": [],
-   "new": 2,
-   "updated": 6,
+   "new": 4,
+   "updated": 8,
    "bulk": [],
    "programmatic": [
     {
      "section": "zh-hans",
-     "pages": 108,
-     "new": 2
+     "pages": 102,
+     "new": 3
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.qustodio.com/sitemap_index.xml",
-   "pages": 556,
+   "pages": 552,
    "undated": 0,
-   "new_urls": 1,
+   "new_urls": 3,
    "play": "Publishes a few trend-driven safety guides for parents, plus a phone-readiness guide and an alerts page.",
    "aimed": "Parents of teens, worried about trends"
   },
@@ -430,9 +409,9 @@
    "name": "Find My Kids",
    "site": "https://findmykids.org",
    "you": false,
-   "n": 12,
+   "n": 8,
    "site_pages": 996,
-   "n_prev": 0,
+   "n_prev": 4,
    "refreshed": 0,
    "mix": {
     "compare": 0,
@@ -442,20 +421,15 @@
     "case": 0,
     "opinion": 0,
     "news": 0,
-    "landing": 4
+    "landing": 0
    },
    "stages": {
     "learning": 0,
-    "comparing": 1,
-    "buying": 3,
+    "comparing": 0,
+    "buying": 0,
     "customers": 0
    },
-   "topics": [
-    "app for tracking elderly parents",
-    "elderly parent location tracking app",
-    "family location tracking for elderly parents",
-    "family tracking app for elderly parents"
-   ],
+   "topics": [],
    "unclassified": 8,
    "removed": 8,
    "removed_titles": [
@@ -468,7 +442,7 @@
     "Loud signal",
     "Loud signal"
    ],
-   "new": 12,
+   "new": 8,
    "updated": 0,
    "bulk": [],
    "programmatic": [],
@@ -532,6 +506,146 @@
   }
  ],
  "pages": [
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/hoop-app-tinder-teens/",
+   "title": "The Hoop App: Where Tinder for Teens Meets Snapchat",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2020-02-18T18:47:56+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Hoop app safety risks for kids",
+   "search": "is hoop app safe for kids",
+   "why": "Educates parents on emerging app risks to drive awareness and position Bark as safety expert."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/online-multiplayer-games/",
+   "title": "Our Picks Of Family-Friendly Multiplayer Games Online",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2020-05-07T17:04:29+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "family-friendly multiplayer games online",
+   "search": "best family-friendly multiplayer games online",
+   "why": "Builds authority in family safety by curating trusted games parents can let kids play."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/how-does-zoom-work/",
+   "title": "How Does Zoom Work? Video Calls for School and Business",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2020-03-25T22:45:13+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "How Zoom works for families",
+   "search": "how does Zoom work",
+   "why": "Educates parents about video conferencing tools and safety concerns for kids."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/learning-apps/",
+   "title": "15 Learning Apps Your Kids Will Be Sure to Actually Love",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2021-06-09T20:30:29+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "Learning apps for kids",
+   "search": "best learning apps for kids",
+   "why": "Positions Bark as trusted advisor for families researching educational tools for children."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/healthy-tech-habits-for-kids/",
+   "title": "5 Healthy Tech Habits for Kids",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2023-06-27T17:19:26+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "Healthy tech habits for kids",
+   "search": "healthy tech habits for children",
+   "why": "Establishes parenting authority and captures parents researching screen time and digital wellness."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/ios-16/",
+   "title": "iOS 16: What Parents & Families Need to Know",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2022-09-09T17:49:16+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "iOS 16 safety features for parents",
+   "search": "iOS 16 what parents need to know",
+   "why": "Establishes Bark as trusted guide for parents navigating iOS updates and digital safety risks."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/content-reviews/",
+   "title": "Content Reviews",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2022-11-19T00:57:13+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "list",
+   "stage": "learning",
+   "topic": "Content reviews for parents",
+   "search": "movie TV show game review for kids",
+   "why": "Builds trust with parents researching content safety for their children."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/learn/medicaid/",
+   "title": "Medicaid-Funded Bark Devices for I/DD Support",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2026-09-10T18:25:45+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "landing",
+   "stage": "buying",
+   "topic": "Medicaid-funded safety devices I/DD",
+   "search": "Medicaid funded Bark Phone Watch",
+   "why": "Drives qualification and purchase by showing Medicaid-eligible families how to access products with government funding."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/learn/bcp-resources/safety-at-school-a-case-study-with-mount-vernon-presbyterian-school/",
+   "title": "Safety at school: A case study with Mount Vernon Presbyterian School",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2026-04-08T18:55:12+00:00",
+   "first_seen": "2026-10-20T02:19:58+00:00",
+   "type": "case",
+   "stage": "buying",
+   "topic": "School safety with parent portal",
+   "search": "school safety parent alerts online protection",
+   "why": "Shows real school using Parent Portal to keep students safe with parent involvement and partnership."
+  },
+  {
+   "site": "Bark",
+   "url": "https://www.bark.us/blog/youtube-kids-isnt-foolproof/",
+   "title": "YouTube Kids Isn't Foolproof: What Can Still Slip Through",
+   "date": "2026-12-07T19:44:57+00:00",
+   "kind": "updated",
+   "published": "2026-11-04T14:03:16+00:00",
+   "first_seen": "2026-11-09T16:29:16+00:00",
+   "type": "howto",
+   "stage": "learning",
+   "topic": "YouTube Kids safety concerns",
+   "search": "is YouTube Kids safe for children",
+   "why": "Builds trust by exposing risks parents face, positions Bark as the solution."
+  },
   {
    "site": "Bark",
    "url": "https://www.bark.us/blog/parenting-skills/",
@@ -604,20 +718,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/blog/learning-apps/",
-   "title": "15 Learning Apps Your Kids Will Be Sure to Actually Love",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2021-06-09T20:30:29+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Learning apps for kids",
-   "search": "best learning apps for kids",
-   "why": "Positions Bark as trusted advisor for families researching educational tools for children."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/blog/emoji-slang-guide/",
    "title": "2025 Emoji Meanings: An Emoji Dictionary for Parents",
    "date": "2026-11-23T18:18:31+00:00",
@@ -629,20 +729,6 @@
    "topic": "Emoji meanings and slang guide",
    "search": "emoji meanings for parents teens",
    "why": "Educates parents on hidden emoji meanings to monitor children's online communications."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/content-reviews/",
-   "title": "Content Reviews",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2022-11-19T00:57:13+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Content reviews for parents",
-   "search": "movie TV show game review for kids",
-   "why": "Builds trust with parents researching content safety for their children."
   },
   {
    "site": "Bark",
@@ -716,118 +802,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/bark-phone-pro/",
-   "title": "Bark Phone Pro",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2026-02-11T14:17:41+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Bark Phone Pro kids smartphone",
-   "search": "best phone for kids safety features",
-   "why": "Converts ready-to-buy parents with device specs, pricing, and parental control features."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/switch-and-save-gabb/",
-   "title": "Switch from Gabb & Save | Bark",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2026-06-29T19:41:25+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Switch from Gabb to Bark",
-   "search": "switch from gabb to bark phone save",
-   "why": "Converts Gabb customers with exclusive discounts and direct feature comparison."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bark-phone-vs-att-kids-phones-plans/",
-   "title": "Bark Phone vs AT&T Phones for Kids: Which Is the Best Option for Kids & Teens?",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2023-02-23T19:35:31+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Bark Phone vs AT&T kids phones",
-   "search": "best kids phone vs AT&T",
-   "why": "Captures buyers comparing Bark Phone with AT&T's competing family phone offerings."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bark-phone-vs-metro-pcs-kids-phones-plans/",
-   "title": "Bark Phone vs Metro Phones: Which Is the Best Option for Kids & Teens?",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2023-02-23T19:41:36+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Kids phones parental controls comparison",
-   "search": "Bark Phone vs Metro PCS kids phones",
-   "why": "Converts buyers actively comparing Bark with competitor MetroPCS before purchasing."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bark-phone-vs-mint-mobile-kids-phones-plans/",
-   "title": "Bark Phone vs Mint Mobile: Which Is the Best Option for Kids?",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2023-07-18T13:59:04+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "kids phone plans comparison",
-   "search": "Bark Phone vs Mint Mobile kids phones",
-   "why": "Captures parents evaluating Bark against competitor alternatives during purchase decision."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bark-phone-vs-verizon-kids-phones-plans/",
-   "title": "Bark Phone vs Verizon Phones for Kids",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2023-02-14T20:16:45+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Kids phone safety features comparison",
-   "search": "Bark Phone vs Verizon kids phone",
-   "why": "Converts parents deciding between Bark and Verizon kid phones with direct feature comparison."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bark-phone-vs-walmart-family-mobile-kids-phones-plans/",
-   "title": "Bark Phone vs Walmart Family Mobile: Which Is the Best Option for Kids?",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2023-02-23T19:45:53+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "compare",
-   "stage": "buying",
-   "topic": "Bark Phone vs Walmart Family Mobile",
-   "search": "Bark Phone vs Walmart Family Mobile kids",
-   "why": "Captures parents ready to buy, comparing Bark's solution against a direct competitor's offering."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/bark-watch/",
-   "title": "The Bark Watch | Bark",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2024-10-01T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Kids smartwatch with GPS tracking",
-   "search": "best kids smartwatch GPS tracking",
-   "why": "Converts buyers ready to purchase a kid-safe smartwatch with location tracking."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/learn/get-started/",
    "title": "Get Started",
    "date": "2026-11-23T18:18:31+00:00",
@@ -867,20 +841,6 @@
    "topic": "Connected Communities program implementation",
    "search": "how schools use Bark monitoring software",
    "why": "Demonstrates real customer success with Connected Communities program for school digital safety."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/bcp-resources/safety-at-school-a-case-study-with-mount-vernon-presbyterian-school/",
-   "title": "Safety at school: A case study with Mount Vernon Presbyterian School",
-   "date": "2026-11-23T18:18:31+00:00",
-   "kind": "updated",
-   "published": "2026-04-08T18:55:12+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "School safety with parent portal",
-   "search": "school safety parent alerts online protection",
-   "why": "Shows real school using Parent Portal to keep students safe with parent involvement and partnership."
   },
   {
    "site": "Bark",
@@ -1080,20 +1040,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/blog/is-tiktok-dangerous/",
-   "title": "Is TikTok Actually Dangerous for My Kid?",
-   "date": "2026-11-09T16:29:16+00:00",
-   "kind": "updated",
-   "published": "2026-10-08T17:27:09+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Is TikTok safe for kids",
-   "search": "is tiktok dangerous for kids",
-   "why": "Builds authority on child safety by answering parent concerns about popular platforms."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/blog/what-age-can-kids-trick-or-treat-alone/",
    "title": "How Do I Know My Kid Is Ready To Trick-or-Treat Without Me?",
    "date": "2026-11-09T16:29:16+00:00",
@@ -1133,20 +1079,6 @@
    "topic": "Bark for Schools Advanced monitoring features",
    "search": "Bark for Schools Advanced Canva monitoring",
    "why": "Announces new school safety monitoring capabilities to existing institutional customers."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/blog/youtube-kids-isnt-foolproof/",
-   "title": "YouTube Kids Isn't Foolproof: What Can Still Slip Through",
-   "date": "2026-11-09T16:29:16+00:00",
-   "kind": "new",
-   "published": "2026-11-04T14:03:16+00:00",
-   "first_seen": "2026-11-09T16:29:16+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "YouTube Kids safety concerns",
-   "search": "is YouTube Kids safe for children",
-   "why": "Builds trust by exposing risks parents face, positions Bark as the solution."
   },
   {
    "site": "Bark",
@@ -1388,20 +1320,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/blog/healthy-tech-habits-for-kids/",
-   "title": "5 Healthy Tech Habits for Kids",
-   "date": "2026-11-05T16:57:48+00:00",
-   "kind": "bulk",
-   "published": "2023-06-27T17:19:26+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Healthy tech habits for kids",
-   "search": "healthy tech habits for children",
-   "why": "Establishes parenting authority and captures parents researching screen time and digital wellness."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/blog/best-educational-apps/",
    "title": "The Best Educational Apps and Learning Tools for Kids",
    "date": "2026-11-05T16:57:46+00:00",
@@ -1455,20 +1373,6 @@
    "topic": "Video sharing apps for kids safety",
    "search": "video sharing apps kids safe",
    "why": "Establishes Bark as trusted guide for parents navigating children's digital safety risks."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/blog/ios-16/",
-   "title": "iOS 16: What Parents & Families Need to Know",
-   "date": "2026-11-05T16:57:39+00:00",
-   "kind": "bulk",
-   "published": "2022-09-09T17:49:16+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "iOS 16 safety features for parents",
-   "search": "iOS 16 what parents need to know",
-   "why": "Establishes Bark as trusted guide for parents navigating iOS updates and digital safety risks."
   },
   {
    "site": "Bark",
@@ -1626,20 +1530,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/blog/online-multiplayer-games/",
-   "title": "Our Picks Of Family-Friendly Multiplayer Games Online",
-   "date": "2026-11-05T16:57:15+00:00",
-   "kind": "bulk",
-   "published": "2020-05-07T17:04:29+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "family-friendly multiplayer games online",
-   "search": "best family-friendly multiplayer games online",
-   "why": "Builds authority in family safety by curating trusted games parents can let kids play."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/blog/sexual-assault-awareness-child/",
    "title": "Sexual Assault and Awareness: How to Support and Empower Your Child",
    "date": "2026-11-05T16:57:13+00:00",
@@ -1668,20 +1558,6 @@
   },
   {
    "site": "Bark",
-   "url": "https://www.bark.us/blog/how-does-zoom-work/",
-   "title": "How Does Zoom Work? Video Calls for School and Business",
-   "date": "2026-11-05T16:57:09+00:00",
-   "kind": "bulk",
-   "published": "2020-03-25T22:45:13+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "How Zoom works for families",
-   "search": "how does Zoom work",
-   "why": "Educates parents about video conferencing tools and safety concerns for kids."
-  },
-  {
-   "site": "Bark",
    "url": "https://www.bark.us/blog/byte-app-kids/",
    "title": "What Parents Need to Know About the Byte App",
    "date": "2026-11-05T16:57:07+00:00",
@@ -1693,20 +1569,6 @@
    "topic": "Byte app safety for kids",
    "search": "is byte app safe for kids",
    "why": "Educates parents about a social app their kids use, positioning Bark as the expert guide."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/blog/hoop-app-tinder-teens/",
-   "title": "The Hoop App: Where Tinder for Teens Meets Snapchat",
-   "date": "2026-11-05T16:57:06+00:00",
-   "kind": "bulk",
-   "published": "2020-02-18T18:47:56+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Hoop app safety risks for kids",
-   "search": "is hoop app safe for kids",
-   "why": "Educates parents on emerging app risks to drive awareness and position Bark as safety expert."
   },
   {
    "site": "Bark",
@@ -2245,7 +2107,7 @@
    "url": "https://www.bark.us/blog/bullying-in-video-games/",
    "title": "Bullying in Online Games: Voice Chat, Trash Talk, and When It Crosses a Line",
    "date": "2026-10-19T14:41:50+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-19T14:41:50+00:00",
    "first_seen": "2026-10-20T02:19:58+00:00",
    "type": "howto",
@@ -2259,7 +2121,7 @@
    "url": "https://www.qustodio.com/en/blog/alert-resources/",
    "title": "Know what to do next with Alert resources",
    "date": "2026-10-19T09:31:56+00:00",
-   "kind": "new",
+   "kind": "unknown",
    "published": "2026-10-19T09:31:56+00:00",
    "first_seen": "2026-10-20T02:19:58+00:00",
    "type": "landing",
@@ -2297,20 +2159,6 @@
    "why": "Establishes framework for parents learning digital safety basics and Qustodio's role."
   },
   {
-   "site": "Bark",
-   "url": "https://www.bark.us/learn/medicaid/",
-   "title": "Medicaid-Funded Bark Devices for I/DD Support",
-   "date": "2026-10-13T19:37:09+00:00",
-   "kind": "updated",
-   "published": "2026-09-10T18:25:45+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Medicaid-funded safety devices I/DD",
-   "search": "Medicaid funded Bark Phone Watch",
-   "why": "Drives qualification and purchase by showing Medicaid-eligible families how to access products with government funding."
-  },
-  {
    "site": "Qustodio",
    "url": "https://www.qustodio.com/en/blog/social-media-teen-loneliness/",
    "title": "Is social media making teens lonelier, or helping them connect?",
@@ -2325,62 +2173,6 @@
    "why": "Educates parents on teen social media risks, positioning Qustodio as trusted family safety expert."
   },
   {
-   "site": "Qustodio",
-   "url": "https://www.qustodio.com/en/the-digital-dilemma/",
-   "title": "The Digital Dilemma",
-   "date": "2026-10-05T13:37:49+00:00",
-   "kind": "updated",
-   "published": "2025-01-13T14:45:00+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "Children's screen time digital safety trends",
-   "search": "children screen time report 2024",
-   "why": "Establishes thought leadership in child digital safety through original annual research data."
-  },
-  {
-   "site": "Qustodio",
-   "url": "https://www.qustodio.com/en/lost-in-the-scroll/",
-   "title": "Lost in the Scroll",
-   "date": "2026-10-05T13:13:51+00:00",
-   "kind": "updated",
-   "published": "2026-01-09T18:01:05+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "Children's app and AI usage trends",
-   "search": "children app usage AI statistics 2025",
-   "why": "Establishes thought leadership with original research data on digital parenting trends."
-  },
-  {
-   "site": "Qustodio",
-   "url": "https://www.qustodio.com/en/blog/online-impersonation-kids/",
-   "title": "Catfishing, copycats, and fakes: a parents’ guide to online impersonation",
-   "date": "2026-10-05T13:10:31+00:00",
-   "kind": "updated",
-   "published": "2026-09-30T14:16:43+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Online impersonation risks for kids",
-   "search": "online impersonation catfishing children safety",
-   "why": "Educates parents on recognizing and preventing online impersonation threats to children."
-  },
-  {
-   "site": "Bark",
-   "url": "https://www.bark.us/blog/what-teens-wish-parents-knew-mental-health/",
-   "title": "What Teens Wish Their Parents Knew About Their Mental Health",
-   "date": "2026-10-02T12:53:19+00:00",
-   "kind": "unknown",
-   "published": "2026-10-02T12:53:19+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Teen mental health conversations with parents",
-   "search": "how to talk to teen about mental health",
-   "why": "Educates parents on teen mental health to establish trust and position Bark as a safety partner."
-  },
-  {
    "site": "Bark",
    "url": "https://www.bark.us/product-update/",
    "title": "Product Updates Archive",
@@ -2393,20 +2185,6 @@
    "topic": "Product updates and feature releases",
    "search": "Bark product updates features",
    "why": "Keeps existing customers informed of new features and improvements to the platform."
-  },
-  {
-   "site": "Qustodio",
-   "url": "https://www.qustodio.com/en/research/",
-   "title": "Research Archive | Qustodio",
-   "date": "2026-02-10T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-02-10T00:00:00+00:00",
-   "first_seen": "2026-10-20T02:19:58+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "algorithms apps AI shaping childhood",
-   "search": "how algorithms affect children online",
-   "why": "Establishes thought leadership and builds trust with parents researching child safety."
   },
   {
    "site": "Qustodio",
@@ -2753,6 +2531,54 @@
      "updated": 5,
      "removed": 0,
      "pages": 448
+    },
+    "GeoZilla": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 15
+    },
+    "Find My Kids": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 996
+    },
+    "Google Family Link": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 3
+    }
+   }
+  },
+  {
+   "week": "2026-W50",
+   "date": "2026-12-07T19:44:57+00:00",
+   "sites": {
+    "Life360": {
+     "new": 0,
+     "updated": 1,
+     "removed": 0,
+     "pages": 3
+    },
+    "Bark": {
+     "new": 4,
+     "updated": 40,
+     "removed": 0,
+     "pages": 1399
+    },
+    "FamiSafe": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Qustodio": {
+     "new": 2,
+     "updated": 4,
+     "removed": 0,
+     "pages": 450
     },
     "GeoZilla": {
      "new": 0,
